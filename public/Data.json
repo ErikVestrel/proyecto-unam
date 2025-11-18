@@ -1,0 +1,17 @@
+{
+  "exam": [
+    {
+      "id": 1,
+      "subject": "Español",
+      "question": "En el siguiente enunciado, ¿qué recurso retórico predomina? “El tiempo es un ladrón que nos quita sin pedir permiso.”",
+      "choices": {
+        "A": "Metonimia",
+        "B": "Hipérbole",
+        "C": "Metáfora",
+        "D": "Sinécdoque"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    }
+  ]
+}

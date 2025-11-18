@@ -1,0 +1,1440 @@
+[{
+      "id": 1,
+      "subject": "Español",
+      "question": "En el siguiente enunciado, ¿qué recurso retórico predomina? “El tiempo es un ladrón que nos quita sin pedir permiso.”",
+      "choices": {
+        "A": "Metonimia",
+        "B": "Hipérbole",
+        "C": "Metáfora",
+        "D": "Sinécdoque"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+
+
+    {
+      "id": 2,
+      "subject": "Español",
+      "question": "¿Cuál es la función principal de un texto argumentativo?",
+      "choices": {
+        "A": "Describir características físicas de algo",
+        "B": "Exponer causas y consecuencias sin defender postura",
+        "C": "Presentar una tesis y defenderla con razones y evidencias",
+        "D": "Narrar hechos en orden cronológico"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 3,
+      "subject": "Español",
+      "question": "Identifica la oración con error ortográfico:",
+      "choices": {
+        "A": "El árbol perdió sus hojas este otoño.",
+        "B": "Sé paciente con tus compañeros.",
+        "C": "Voy a ver a mi tío mañana.",
+        "D": "No se si vendrá a la fiesta."
+      },
+      "answer": "D",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 4,
+      "subject": "Español",
+      "question": "¿Qué tipo de conector expresa causa?",
+      "choices": {
+        "A": "sin embargo",
+        "B": "por lo tanto",
+        "C": "porque",
+        "D": "aun cuando"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 5,
+      "subject": "Español",
+      "question": "En la oración ‘Caminaba lento porque llovía’, ‘porque llovía’ es:",
+      "choices": {
+        "A": "Complemento directo",
+        "B": "Complemento circunstancial de causa",
+        "C": "Aposición",
+        "D": "Complemento agente"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 6,
+      "subject": "Español",
+      "question": "Elige la definición correcta de 'anáfora' en literatura:",
+      "choices": {
+        "A": "Repetición de una palabra al final de versos",
+        "B": "Cambio abrupto de tono",
+        "C": "Repetición de una palabra al inicio de versos o frases",
+        "D": "Comparación con 'como'"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 7,
+      "subject": "Español",
+      "question": "¿Cuál de las siguientes oraciones es un ejemplo de perífrasis verbal?",
+      "choices": {
+        "A": "Voy a estudiar mañana.",
+        "B": "Estudié ayer.",
+        "C": "Estudio todos los días.",
+        "D": "Estudiaré más tarde."
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 8,
+      "subject": "Español",
+      "question": "Selecciona la opción con la mejor restitución del registro formal: ‘Oye, pásame eso’ →",
+      "choices": {
+        "A": "Pásame eso, porfa.",
+        "B": "¿Me podrías proporcionar ese documento, por favor?",
+        "C": "Dame eso ya.",
+        "D": "Échame esa cosa."
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 9,
+      "subject": "Español",
+      "question": "¿Qué recurso usa el autor cuando emplea ‘la luna lloraba’ (prosopopeya)?",
+      "choices": {
+        "A": "Metáfora",
+        "B": "Personificación",
+        "C": "Hipérbole",
+        "D": "Sinécdoque"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 10,
+      "subject": "Español",
+      "question": "En comprensión lectora, la idea principal de un párrafo es:",
+      "choices": {
+        "A": "Una cita textual",
+        "B": "La información secundaria que lo acompaña",
+        "C": "La afirmación central que organiza las oraciones del párrafo",
+        "D": "Un ejemplo aislado"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 11,
+      "subject": "Español",
+      "question": "¿Cuál es el error gramatical en: ‘La gente está feliz por sus logros personal’?",
+      "choices": {
+        "A": "Concordancia de número en sujeto",
+        "B": "Verbo mal conjugado",
+        "C": "Concordancia de género en 'personal'",
+        "D": "Uso incorrecto de preposición"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 12,
+      "subject": "Español",
+      "question": "¿Qué tipo de párrafo es más propio de un ensayo académico?",
+      "choices": {
+        "A": "Narrativo",
+        "B": "Argumentativo",
+        "C": "Descriptivo puro",
+        "D": "Instructivo"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 13,
+      "subject": "Español",
+      "question": "Elige la opción que presenta dos sinónimos adecuados: ‘rápido’ — ?",
+      "choices": {
+        "A": "Veloz — lento",
+        "B": "Ligero — pesado",
+        "C": "Veloz — ágil",
+        "D": "Fugaz — inmóvil"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 14,
+      "subject": "Español",
+      "question": "¿Qué elemento del párrafo suele presentar la tesis?",
+      "choices": {
+        "A": "Conclusión",
+        "B": "Introducción",
+        "C": "Ejemplo",
+        "D": "Anecdotario"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 15,
+      "subject": "Español",
+      "question": "Identifica la oración pasiva:",
+      "choices": {
+        "A": "El niño rompió el vaso.",
+        "B": "Se rompió el vaso accidentalmente.",
+        "C": "El vaso fue roto por el niño.",
+        "D": "Romperán el vaso mañana."
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 16,
+      "subject": "Español",
+      "question": "¿Cuál es el valor lógico del verbo en un enunciado prescriptivo?",
+      "choices": {
+        "A": "Describir un hecho",
+        "B": "Expresar obligación o norma",
+        "C": "Narrar una secuencia",
+        "D": "Expresar duda"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 17,
+      "subject": "Español",
+      "question": "Selecciona la opción con la correcta puntuación:",
+      "choices": {
+        "A": "Si vienes, avísame; por favor",
+        "B": "Si vienes avísame por favor",
+        "C": "Si vienes, avísame, por favor.",
+        "D": "Si vienes avísame, por favor."
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 18,
+      "subject": "Español",
+      "question": "En una conclusión académica adecuada, ¿qué debe evitarse?",
+      "choices": {
+        "A": "Resumen de hallazgos",
+        "B": "Introducir nueva evidencia fundamental",
+        "C": "Sintetizar implicaciones",
+        "D": "Recomendar pasos siguientes"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 19,
+      "subject": "Matemáticas",
+      "question": "Si f(x)=2x^3-3x^2+ax+b tiene raíz doble en x=1, ¿cuál es a+b?",
+      "choices": { "A": "1", "B": "0", "C": "-1", "D": "2" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 20,
+      "subject": "Matemáticas",
+      "question": "Resuelve: ¿Cuál es la hipotenusa de un triángulo rectángulo con catetos 9 y 12?",
+      "choices": { "A": "15", "B": "\u221a225", "C": "21", "D": "\u221a81" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 21,
+      "subject": "Matemáticas",
+      "question": "Si P(A)=0.3 y P(B)=0.4 son independientes, ¿cuál es P(A\u2229B)?",
+      "choices": { "A": "0.12", "B": "0.7", "C": "0.1", "D": "0.3" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 22,
+      "subject": "Matemáticas",
+      "question": "La derivada de g(x)=ln(x^2+1) es:",
+      "choices": {
+        "A": "1/(x^2+1)",
+        "B": "2x/(x^2+1)",
+        "C": "x/(x^2+1)",
+        "D": "2/(x^2+1)"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 23,
+      "subject": "Matemáticas",
+      "question": "Resuelve: 2x+3=11 → x = ?",
+      "choices": { "A": "3", "B": "4", "C": "5", "D": "6" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 24,
+      "subject": "Matemáticas",
+      "question": "Si la media de {4,7,9,12,18} es m, ¿cuál es m?",
+      "choices": { "A": "8", "B": "10", "C": "9", "D": "7.2" },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 25,
+      "subject": "Matemáticas",
+      "question": "Coeficiente de variación para media 50 y desviación 5:",
+      "choices": { "A": "10%", "B": "1%", "C": "100%", "D": "50%" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 26,
+      "subject": "Matemáticas",
+      "question": "Si un número x satisface x^2-5x+6=0, ¿qué valores toma x?",
+      "choices": { "A": "2 y 3", "B": "-2 y -3", "C": "1 y 6", "D": "0 y 6" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 27,
+      "subject": "Matemáticas",
+      "question": "La integral de 2x dx es:",
+      "choices": { "A": "x^2+C", "B": "2x^2+C", "C": "x+C", "D": "x^3/3 + C" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 28,
+      "subject": "Matemáticas",
+      "question": "En el triángulo rectángulo, si sen(θ)=3/5, ¿cos(θ)=?",
+      "choices": { "A": "4/5", "B": "3/4", "C": "5/4", "D": "\u221a(1-9/25)" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 29,
+      "subject": "Matemáticas",
+      "question": "¿Cuál es la solución de la ecuación exponencial 2^{x}=8?",
+      "choices": { "A": "x=2", "B": "x=3", "C": "x=4", "D": "x=1/3" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 30,
+      "subject": "Matemáticas",
+      "question": "Si los probables resultados de un experimento equiprobable son 5, probabilidad de evento compuesto de 2 resultados es:",
+      "choices": { "A": "2/5", "B": "1/5", "C": "3/5", "D": "4/5" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 31,
+      "subject": "Matemáticas",
+      "question": "Resuelve sistema: x+y=5, x-y=1 → (x,y) = ?",
+      "choices": { "A": "(2,3)", "B": "(3,2)", "C": "(1,4)", "D": "(4,1)" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 32,
+      "subject": "Matemáticas",
+      "question": "Si P(A\u222aB)=0.7, P(A)=0.4 y P(B)=0.5, ¿qué vale P(A\u2229B)?",
+      "choices": { "A": "0.2", "B": "0.1", "C": "0.3", "D": "0.4" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 33,
+      "subject": "Matemáticas",
+      "question": "La suma de ángulos internos de un triángulo es:",
+      "choices": { "A": "180°", "B": "360°", "C": "90°", "D": "270°" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 34,
+      "subject": "Matemáticas",
+      "question": "¿Cuál es la pendiente de la recta que pasa por (1,2) y (3,8)?",
+      "choices": { "A": "3", "B": "2", "C": "\u221a3", "D": "6" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 35,
+      "subject": "Matemáticas",
+      "question": "Factoriza: x^2-9 = ?",
+      "choices": {
+        "A": "(x-3)(x+3)",
+        "B": "(x-9)(x+1)",
+        "C": "(x-1)(x-9)",
+        "D": "(x+3)^2"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 36,
+      "subject": "Matemáticas",
+      "question": "Si f(x)=ax+b es bijectiva en R, ¿qué condición debe cumplirse?",
+      "choices": { "A": "a=0", "B": "a\\ne 0", "C": "b=0", "D": "a>0" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 37,
+      "subject": "Matemáticas",
+      "question": "La desviación estándar de {2,4,6,8} es: (sin redondear aproximadamente)",
+      "choices": {
+        "A": "\u221a5",
+        "B": "\u221a2.5",
+        "C": "\u221a(5/2)",
+        "D": "\u221a(5)≈2.236"
+      },
+      "answer": "D",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 38,
+      "subject": "Matemáticas",
+      "question": "Resuelve: log_{10}(1000) = ?",
+      "choices": { "A": "2", "B": "3", "C": "1", "D": "4" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 39,
+      "subject": "Matemáticas",
+      "question": "Si la varianza es 9, la desviación estándar es:",
+      "choices": { "A": "3", "B": "9", "C": "\u221a9=3", "D": "81" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 40,
+      "subject": "Matemáticas",
+      "question": "¿Qué tipo de función es f(x)=x^2?",
+      "choices": {
+        "A": "Lineal",
+        "B": "Cuadrática",
+        "C": "Exponencial",
+        "D": "Logarítmica"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+     {
+      "id": 41,
+      "subject": "Matemáticas",
+      "question": "Sea matriz 2x2 A con determinante 0, entonces A es:",
+      "choices": {
+        "A": "Invertible",
+        "B": "Singular",
+        "C": "Ortogonal",
+        "D": "Diagonalizable siempre"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 42,
+      "subject": "Matemáticas",
+      "question": "Si una progresión aritmética tiene primer término 3 y diferencia 2, el quinto término es:",
+      "choices": { "A": "11", "B": "13", "C": "9", "D": "7" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 43,
+      "subject": "Historia Universal",
+      "question": "¿Cuál civilización construyó las pirámides de Gizeh?",
+      "choices": {
+        "A": "Mesopotamia",
+        "B": "Egipto antiguo",
+        "C": "Maya",
+        "D": "China antigua"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 44,
+      "subject": "Historia Universal",
+      "question": "El Renacimiento se originó principalmente en:",
+      "choices": {
+        "A": "Inglaterra",
+        "B": "Francia",
+        "C": "Italia",
+        "D": "Alemania"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 45,
+      "subject": "Historia Universal",
+      "question": "La Revolución Industrial comenzó en el siglo:",
+      "choices": {
+        "A": "XVIII (18)",
+        "B": "XIX (19)",
+        "C": "XVII (17)",
+        "D": "XX (20)"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 46,
+      "subject": "Historia Universal",
+      "question": "La Ilustración promovió:",
+      "choices": {
+        "A": "Énfasis en la tradición sobre la razón",
+        "B": "Razonamiento, ciencia y derechos individuales",
+        "C": "El reforzamiento del absolutismo",
+        "D": "Economía feudal"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 47,
+      "subject": "Historia Universal",
+      "question": "¿Cuál fue una causa directa de la Primera Guerra Mundial?",
+      "choices": {
+        "A": "Crisis de los misiles",
+        "B": "Asesinato del archiduque Francisco Fernando",
+        "C": "Revolución industrial",
+        "D": "Descubrimiento de América"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 48,
+      "subject": "Historia Universal",
+      "question": "El tratado que puso fin a la Primera Guerra Mundial fue:",
+      "choices": {
+        "A": "Versalles",
+        "B": "Tordesillas",
+        "C": "Paz de Westfalia",
+        "D": "Yalta"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 49,
+      "subject": "Historia Universal",
+      "question": "La Guerra Fría fue principalmente un conflicto entre:",
+      "choices": {
+        "A": "Reino Unido y Alemania",
+        "B": "Estados Unidos y la Unión Soviética",
+        "C": "Francia y España",
+        "D": "China y Japón"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 50,
+      "subject": "Historia Universal",
+      "question": "La descolonización del África subsahariana tuvo su auge en:",
+      "choices": {
+        "A": "Siglo XIX",
+        "B": "Décadas de 1950–1970",
+        "C": "Siglo XVIII",
+        "D": "Década de 1930"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 51,
+      "subject": "Historia Universal",
+      "question": "¿Qué evento marcó el inicio de la Edad Media en Europa (según la historiografía tradicional)?",
+      "choices": {
+        "A": "Caída del Imperio Romano de Occidente",
+        "B": "Descubrimiento de América",
+        "C": "Revolución Francesa",
+        "D": "Ilustración"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 52,
+      "subject": "Historia Universal",
+      "question": "El fascismo surgió como ideología importante en:",
+      "choices": {
+        "A": "Italia y Alemania en el siglo XX",
+        "B": "Reino Unido en el siglo XIX",
+        "C": "Estados Unidos en el siglo XVIII",
+        "D": "Japón en el siglo XVII"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 53,
+      "subject": "Historia Universal",
+      "question": "El proceso de industrialización aceleró la urbanización porque:",
+      "choices": {
+        "A": "Se incrementó la agricultura tradicional",
+        "B": "Las fábricas concentraron trabajo en ciudades",
+        "C": "Disminuyeron las oportunidades laborales",
+        "D": "Se promovió el feudalismo"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 54,
+      "subject": "Historia Universal",
+      "question": "El pensamiento liberal clásico defendía:",
+      "choices": {
+        "A": "La intervención absoluta del Estado en la economía",
+        "B": "Libertades individuales y mercado libre",
+        "C": "Supremacía de la nobleza",
+        "D": "Abolición de la propiedad privada"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 55,
+      "subject": "Historia Universal",
+      "question": "La revolución rusa de 1917 condujo a la creación de:",
+      "choices": {
+        "A": "Una monarquía constituida",
+        "B": "La Unión Soviética (a la larga)",
+        "C": "El imperio austrohúngaro",
+        "D": "La OTAN"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 56,
+      "subject": "Historia Universal",
+      "question": "El movimiento de independencia de las colonias americanas del siglo XIX estuvo influido por:",
+      "choices": {
+        "A": "La Revolución Francesa y la Ilustración",
+        "B": "El absolutismo europeo",
+        "C": "Las cruzadas",
+        "D": "La peste negra"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 57,
+      "subject": "Historia de México",
+      "question": "¿Quién proclamó el Grito de Dolores el 16 de septiembre de 1810?",
+      "choices": {
+        "A": "José María Morelos",
+        "B": "Miguel Hidalgo y Costilla",
+        "C": "Agustín de Iturbide",
+        "D": "Vicente Guerrero"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 58,
+      "subject": "Historia de México",
+      "question": "El Plan de Iguala (1821) fue liderado por:",
+      "choices": {
+        "A": "Miguel Hidalgo",
+        "B": "Benito Juárez",
+        "C": "Agustín de Iturbide",
+        "D": "Porfirio Díaz"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 59,
+      "subject": "Historia de México",
+      "question": "La Reforma liberal en México (1855–1861 aprox.) promovió principalmente:",
+      "choices": {
+        "A": "Fortalecimiento del clero sobre el Estado",
+        "B": "Separación Iglesia-Estado y leyes liberales",
+        "C": "Mayor poder para los terratenientes",
+        "D": "Restauración monárquica"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 60,
+      "subject": "Historia de México",
+      "question": "¿Qué presidente estuvo asociado con el Porfiriato?",
+      "choices": {
+        "A": "Porfirio Díaz",
+        "B": "Lázaro Cárdenas",
+        "C": "Francisco I. Madero",
+        "D": "Venustiano Carranza"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 61,
+      "subject": "Historia de México",
+      "question": "La Constitución Política de los Estados Unidos Mexicanos que actualmente rige fue promulgada en:",
+      "choices": { "A": "1824", "B": "1857", "C": "1917", "D": "1934" },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 62,
+      "subject": "Historia de México",
+      "question": "¿Qué suceso marcó el inicio de la Revolución Mexicana en 1910?",
+      "choices": {
+        "A": "Grito de Dolores",
+        "B": "Plan de Ayala",
+        "C": "Madero llamó a levantarse contra el régimen porfirista",
+        "D": "Consumación de la independencia"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 63,
+      "subject": "Historia de México",
+      "question": "La independencia de México se consumó en:",
+      "choices": { "A": "1810", "B": "1821", "C": "1824", "D": "1808" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 64,
+      "subject": "History de México",
+      "question": "En el gobierno de Lázaro Cárdenas (1934–1940) se destacó por:",
+      "choices": {
+        "A": "Nacionalización del petróleo",
+        "B": "Porfiriato",
+        "C": "Guerra de Reforma",
+        "D": "Consumación de la independencia"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 65,
+      "subject": "Historia de México",
+      "question": "El término 'neoliberalismo' en México se asocia con reformas económicas principalmente desde la década de:",
+      "choices": { "A": "1960", "B": "1970", "C": "1980–1990", "D": "1940" },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 66,
+      "subject": "Historia de México",
+      "question": "La Constitución de 1917 incluyó por primera vez en el mundo:",
+      "choices": {
+        "A": "Derechos laborales y sociales",
+        "B": "Sufragio femenino universal",
+        "C": "Separación de poderes",
+        "D": "Abolición de la esclavitud"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 67,
+      "subject": "Historia de México",
+      "question": "¿Quién fue Benito Juárez?",
+      "choices": {
+        "A": "Un caudillo militar del Porfiriato",
+        "B": "Presidente liberal que impulsó la Reforma",
+        "C": "Líder de la independencia",
+        "D": "Rey de México"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 68,
+      "subject": "Historia de México",
+      "question": "La Intervención estadounidense en México (1846–1848) resultó en:",
+      "choices": {
+        "A": "Ganancias territoriales para México",
+        "B": "Cesión de territorios del norte a Estados Unidos",
+        "C": "La creación del Estado de Texas independiente de EE. UU.",
+        "D": "Un tratado de alianza militar"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 69,
+      "subject": "Historia de México",
+      "question": "¿Qué fue la Guerra de Reforma?",
+      "choices": {
+        "A": "Conflicto entre conservadores y liberales por la Constitución de 1857",
+        "B": "Guerra de independencia",
+        "C": "Rebelión de Cortés",
+        "D": "Guerra con Francia en 1862"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 70,
+      "subject": "Historia de México",
+      "question": "El movimiento zapatista se asocia históricamente con:",
+      "choices": {
+        "A": "La lucha agraria y demandas campesinas durante la Revolución Mexicana",
+        "B": "El porfiriato",
+        "C": "La guerra de independencia",
+        "D": "La conquista española"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 71,
+      "subject": "Biología",
+      "question": "¿Cuál es la unidad básica de la vida?",
+      "choices": {
+        "A": "Molécula",
+        "B": "Célula",
+        "C": "Átomo",
+        "D": "Órgano"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 72,
+      "subject": "Biología",
+      "question": "La síntesis de ARN a partir de ADN se llama:",
+      "choices": {
+        "A": "Traducción",
+        "B": "Replicación",
+        "C": "Transcripción",
+        "D": "Transducción"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 73,
+      "subject": "Biología",
+      "question": "El proceso por el cual las especies cambian a lo largo del tiempo se denomina:",
+      "choices": {
+        "A": "Homeostasis",
+        "B": "Evolución",
+        "C": "Mitocondriosis",
+        "D": "Biogénesis"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 74,
+      "subject": "Biología",
+      "question": "En genética, el alelo recesivo se manifiesta cuando:",
+      "choices": {
+        "A": "Está en homocigosis",
+        "B": "Siempre aparece aunque sea heterocigoto",
+        "C": "Siempre domina sobre el alelo dominante",
+        "D": "Nunca se expresa"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 75,
+      "subject": "Biología",
+      "question": "La fotosíntesis ocurre principalmente en:",
+      "choices": {
+        "A": "Mitocondrias",
+        "B": "Cloroplastos",
+        "C": "Núcleo",
+        "D": "Ribosomas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 76,
+      "subject": "Biología",
+      "question": "¿Qué opción describe mejor la selección natural?",
+      "choices": {
+        "A": "Mecanismo aleatorio sin relación al ambiente",
+        "B": "Filtro donde los organismos con rasgos ventajosos tienden a dejar más descendencia",
+        "C": "Proceso de herencia exclusivamente cultural",
+        "D": "Alteración instantánea del ADN por voluntad"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 77,
+      "subject": "Biología",
+      "question": "La membrana celular está compuesta principalmente por:",
+      "choices": {
+        "A": "Una bicapa lipídica",
+        "B": "Polvo mineral",
+        "C": "Pared celular de celulosa",
+        "D": "Sólido cristalino"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 78,
+      "subject": "Biología",
+      "question": "¿Cuál es la función principal de los ribosomas?",
+      "choices": {
+        "A": "Sintetizar proteínas",
+        "B": "Almacenar energía",
+        "C": "Producir lípidos",
+        "D": "Controlar el pH celular"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 79,
+      "subject": "Biología",
+      "question": "El flujo génico entre poblaciones tiende a:",
+      "choices": {
+        "A": "Aumentar la diferenciación genética",
+        "B": "Reducir la diferenciación genética",
+        "C": "Eliminar mutaciones",
+        "D": "Crear nuevas especies instantáneamente"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 80,
+      "subject": "Biología",
+      "question": "En ecología, un consumidor primario es:",
+      "choices": {
+        "A": "Un productor",
+        "B": "Un herbívoro que se alimenta de productores",
+        "C": "Un descomponedor",
+        "D": "Un omnívoro top predator"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 81,
+      "subject": "Física",
+      "question": "La energía almacenada en un resorte (constante k) comprimido distancia x es:",
+      "choices": { "A": "kx", "B": "(1/2) k x^2", "C": "k^2 x", "D": "k x^2" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 82,
+      "subject": "Física",
+      "question": "La segunda ley de Newton relaciona fuerza, masa y aceleración como:",
+      "choices": { "A": "F=ma", "B": "F=m/v", "C": "F=mv^2", "D": "F=mg" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 83,
+      "subject": "Física",
+      "question": "Si la velocidad de un objeto es constante, su aceleración es:",
+      "choices": {
+        "A": "Positiva",
+        "B": "Negativa",
+        "C": "Cero",
+        "D": "Indefinida"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 84,
+      "subject": "Física",
+      "question": "Ley de Boyle para gases (temperatura constante) se expresa:",
+      "choices": {
+        "A": "P\u00b7V = constante",
+        "B": "P+V = constante",
+        "C": "P/V = constante",
+        "D": "PV^2 = constante"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 85,
+      "subject": "Física",
+      "question": "La potencia eléctrica se calcula como:",
+      "choices": { "A": "P=VI", "B": "P=V/I", "C": "P=I^2/V", "D": "P=V^2/I" },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 86,
+      "subject": "Física",
+      "question": "En un circuito serie, la corriente es:",
+      "choices": {
+        "A": "La misma en todos los elementos",
+        "B": "Distinta en cada resistencia",
+        "C": "Inversa a la resistencia local",
+        "D": "Nula si hay resistencias"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 87,
+      "subject": "Física",
+      "question": "La entropía se asocia principalmente con:",
+      "choices": {
+        "A": "Cantidad de energía total",
+        "B": "Orden y la dispersión de energía",
+        "C": "Masa del sistema",
+        "D": "Presión únicamente"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 88,
+      "subject": "Física",
+      "question": "Un objeto en caída libre (sin rozamiento) cerca de la superficie terrestre tiene aceleración aproximada:",
+      "choices": {
+        "A": "9.8 m/s^2 hacia abajo",
+        "B": "0 m/s^2",
+        "C": "9.8 m/s^2 hacia arriba",
+        "D": "Velocidad constante"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 89,
+      "subject": "Física",
+      "question": "Principio de conservación de la energía indica que:",
+      "choices": {
+        "A": "La energía se crea y destruye libremente",
+        "B": "La energía total de un sistema aislado permanece constante",
+        "C": "La energía útil siempre aumenta",
+        "D": "La masa siempre disminuye"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 90,
+      "subject": "Física",
+      "question": "La frecuencia y la longitud de onda de una onda están relacionadas por:",
+      "choices": {
+        "A": "v = f \u00b7 \u03bb",
+        "B": "v=f/\u03bb",
+        "C": "f=v/\u03bb^2",
+        "D": "v=\u03bb/f^2"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 91,
+      "subject": "Química",
+      "question": "¿Qué partícula subatómica determina el número atómico de un elemento?",
+      "choices": {
+        "A": "Electrones",
+        "B": "Protones",
+        "C": "Neutrones",
+        "D": "Fotones"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 92,
+      "subject": "Química",
+      "question": "Enlace iónico ocurre entre:",
+      "choices": {
+        "A": "Dos no metales",
+        "B": "Metal y no metal con gran diferencia de electronegatividad",
+        "C": "Dos metales",
+        "D": "Moléculas polares no ionizadas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 93,
+      "subject": "Química",
+      "question": "La ecuación química balanceada representa:",
+      "choices": {
+        "A": "La masa no se conserva",
+        "B": "Átomos y masa conservados en reactivos y productos",
+        "C": "Solo la carga se conserva",
+        "D": "Solo el número de moléculas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 94,
+      "subject": "Química",
+      "question": "Grupo funcional -CHO corresponde a:",
+      "choices": {
+        "A": "Alcoholes",
+        "B": "Cetonas",
+        "C": "Aldehídos",
+        "D": "Ácidos carboxílicos"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 95,
+      "subject": "Química",
+      "question": "pH 7 se considera:",
+      "choices": {
+        "A": "Ácido",
+        "B": "Neutro",
+        "C": "Básico",
+        "D": "Fuertemente ácido"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 96,
+      "subject": "Química",
+      "question": "La ley de conservación de la masa fue enunciada por:",
+      "choices": {
+        "A": "Dalton",
+        "B": "Lavoisier",
+        "C": "Mendeleev",
+        "D": "Avogadro"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 97,
+      "subject": "Química",
+      "question": "¿Qué representa el número de Avogadro?",
+      "choices": {
+        "A": "Masa de un átomo en gramos",
+        "B": "Número de partículas en un mol (~6.022\u00d710^23)",
+        "C": "Carga del electrón",
+        "D": "Constante de equilibrio"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 98,
+      "subject": "Química",
+      "question": "Un ácido según Brønsted-Lowry es:",
+      "choices": {
+        "A": "Aceptador de protones",
+        "B": "Donador de protones",
+        "C": "Donador de electrones",
+        "D": "Base fuerte siempre"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 99,
+      "subject": "Química",
+      "question": "Si la temperatura aumenta en una reacción exotérmica, según Le Chatelier, el equilibrio:",
+      "choices": {
+        "A": "Se desplaza hacia productos",
+        "B": "Se desplaza hacia reactivos",
+        "C": "Permanece igual",
+        "D": "La reacción se detiene"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 100,
+      "subject": "Química",
+      "question": "Molécula con enlace covalente no polar es típica entre:",
+      "choices": {
+        "A": "Átomos con electronegatividades muy diferentes",
+        "B": "Dos átomos iguales (p.ej. O2)",
+        "C": "Metal y no metal",
+        "D": "Iones"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 101,
+      "subject": "Literatura",
+      "question": "¿Qué caracteriza al género lírico?",
+      "choices": {
+        "A": "Narración épica de hechos históricos",
+        "B": "Expresión subjetiva de sentimientos y emociones",
+        "C": "Diálogo teatral extenso",
+        "D": "Instrucciones técnicas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 102,
+      "subject": "Literatura",
+      "question": "La metáfora consiste en:",
+      "choices": {
+        "A": "Repetición de sonidos",
+        "B": "Comparación implícita entre dos elementos sin 'como'",
+        "C": "Uso de 'como' para comparar",
+        "D": "Rima consonante"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 103,
+      "subject": "Literatura",
+      "question": "Autor del 'Quijote' es:",
+      "choices": {
+        "A": "Gustavo Adolfo Bécquer",
+        "B": "Miguel de Cervantes Saavedra",
+        "C": "Octavio Paz",
+        "D": "Gabriel García Márquez"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 104,
+      "subject": "Literatura",
+      "question": "¿Qué corriente literaria privilegia lo irracional y lo onírico?",
+      "choices": {
+        "A": "Realismo",
+        "B": "Naturalismo",
+        "C": "Surrealismo",
+        "D": "Clasicismo"
+      },
+      "answer": "C",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 105,
+      "subject": "Literatura",
+      "question": "La rima consonante se da cuando:",
+      "choices": {
+        "A": "Sólo coinciden las vocales finales",
+        "B": "Coinciden vocales y consonantes a partir de la última vocal acentuada",
+        "C": "No hay coincidencia sonora",
+        "D": "Coincide el número de sílabas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 106,
+      "subject": "Literatura",
+      "question": "¿Qué es una redondilla?",
+      "choices": {
+        "A": "Copla de cuatro versos octosílabos con rima ABBA",
+        "B": "Poema sin métrica",
+        "C": "Un verso libre",
+        "D": "Un soneto de 14 versos"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 107,
+      "subject": "Literatura",
+      "question": "El modernismo hispanoamericano está relacionado con:",
+      "choices": {
+        "A": "Rubén Darío y el refinamiento estético",
+        "B": "Miguel de Cervantes",
+        "C": "Homer y la épica griega",
+        "D": "Sólo teatro medieval"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 108,
+      "subject": "Literatura",
+      "question": "La figura retórica que consiste en exagerar se llama:",
+      "choices": {
+        "A": "Hipérbole",
+        "B": "Metáfora",
+        "C": "Anáfora",
+        "D": "Prosopopeya"
+      },
+      "answer": "A",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 109,
+      "subject": "Literatura",
+      "question": "¿Qué es un narrador homodiegético?",
+      "choices": {
+        "A": "Narrador que no participa en la historia",
+        "B": "Narrador que participa en la historia como personaje",
+        "C": "Narrador omnisciente",
+        "D": "Narrador objetivo sin voz propia"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 110,
+      "subject": "Literatura",
+      "question": "En análisis literario, el 'tema' se refiere a:",
+      "choices": {
+        "A": "Estructura métrica",
+        "B": "Idea central o problemática del texto",
+        "C": "Lista de personajes",
+        "D": "Lugar donde se publicó"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+
+    {
+      "id": 111,
+      "subject": "Geografía",
+      "question": "La latitud 0° corresponde a:",
+      "choices": {
+        "A": "Trópico de Cáncer",
+        "B": "Ecuador",
+        "C": "Trópico de Capricornio",
+        "D": "Meridiano de Greenwich"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 112,
+      "subject": "Geografía",
+      "question": "La orografía se ocupa de:",
+      "choices": {
+        "A": "Estudio del clima",
+        "B": "Estudio de las montañas y relieves",
+        "C": "Población urbana",
+        "D": "Economía rural"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 113,
+      "subject": "Geografía",
+      "question": "La tectónica de placas explica:",
+      "choices": {
+        "A": "La circulación de la atmósfera",
+        "B": "El movimiento relativo de grandes fragmentos de la litosfera",
+        "C": "Las migraciones humanas",
+        "D": "La formación de nubes"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 114,
+      "subject": "Geografía",
+      "question": "El clima mediterráneo se caracteriza por:",
+      "choices": {
+        "A": "Lluvias intensas todo el año",
+        "B": "Veranos secos e inviernos húmedos moderados",
+        "C": "Altas precipitaciones en verano exclusivamente",
+        "D": "Temperaturas siempre bajo 0°C"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 115,
+      "subject": "Geografía",
+      "question": "¿Qué es densidad poblacional?",
+      "choices": {
+        "A": "Número de viviendas por ciudad",
+        "B": "Número de personas por unidad de área",
+        "C": "Tasa de crecimiento anual",
+        "D": "Índice de natalidad"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 116,
+      "subject": "Geografía",
+      "question": "El mapa que muestra líneas de igual altitud se llama:",
+      "choices": {
+        "A": "Mapa climático",
+        "B": "Mapa topográfico (curvas de nivel)",
+        "C": "Mapa político",
+        "D": "Mapa demográfico"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 117,
+      "subject": "Geografía",
+      "question": "Recurso no renovable por excelencia es:",
+      "choices": {
+        "A": "Agua superficial",
+        "B": "Petróleo",
+        "C": "Biomasa",
+        "D": "Energía solar"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 118,
+      "subject": "Geografía",
+      "question": "La globalización económica implica:",
+      "choices": {
+        "A": "Aislamiento de mercados",
+        "B": "Integración y flujo transnacional de bienes, capital y servicios",
+        "C": "Rechazo de inversiones internacionales",
+        "D": "Fin de las comunicaciones modernas"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 119,
+      "subject": "Geografía",
+      "question": "Los husos horarios están definidos por meridianos separados cada:",
+      "choices": { "A": "1°", "B": "15°", "C": "30°", "D": "45°" },
+      "answer": "B",
+      "difficulty": "dificil"
+    },
+    {
+      "id": 120,
+      "subject": "Geografía",
+      "question": "La corriente oceánica que tiene gran influencia en el clima de Europa occidental es:",
+      "choices": {
+        "A": "Corriente de Humboldt",
+        "B": "Corriente del Golfo",
+        "C": "Corriente de Brasil",
+        "D": "Corriente de Kuroshio"
+      },
+      "answer": "B",
+      "difficulty": "dificil"
+    }]
